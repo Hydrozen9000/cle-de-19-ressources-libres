@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 820" width="2000" height="1640" font-family="Arial"><rect width="1000" height="820" fill="white"/>
+<circle cx="500" cy="380" r="300" fill="#E0E0E0" stroke="#222" stroke-width="4"/>
+<circle cx="500" cy="380" r="55" fill="white" stroke="#222" stroke-width="3"/>
+<path d="M279.2,299.6 A235,235 0 0 1 720.8,299.6 L659.7,321.9 A170,170 0 0 0 340.3,321.9 Z" fill="#B7D7F2" stroke="#1565C0" stroke-width="3"/>
+<path d="M720.8,460.4 A235,235 0 0 1 279.2,460.4 L340.3,438.1 A170,170 0 0 0 659.7,438.1 Z" fill="#F4B4B4" stroke="#C62828" stroke-width="3"/>
+<circle cx="689.8" cy="310.9" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="601.0" cy="205.1" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="464.9" cy="181.1" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="345.3" cy="250.2" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="298.0" cy="380.0" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="345.3" cy="509.8" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="464.9" cy="578.9" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="601.0" cy="554.9" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<circle cx="689.8" cy="449.1" r="28" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6,4"/>
+<path d="M500,40 A340,340 0 0 1 820,260" fill="none" stroke="#111" stroke-width="4"/><polygon points="820,260 800,250 826,240" fill="#111"/>
+<text x="830" y="150" font-size="26">sens de</text><text x="830" y="180" font-size="26">rotation</text>
+<line x1="300" y1="140" x2="360" y2="215" stroke="#111" stroke-width="2"/><text x="20" y="110" font-size="30" font-weight="bold" fill="#0D47A1">Lumière d’aspiration</text>
+<line x1="300" y1="640" x2="360" y2="560" stroke="#111" stroke-width="2"/><text x="20" y="680" font-size="30" font-weight="bold" fill="#B71C1C">Lumière de refoulement</text>
+<line x1="120" y1="380" x2="335" y2="380" stroke="#111" stroke-width="2"/><text x="10" y="372" font-size="26">zone</text><text x="10" y="404" font-size="26">morte</text>
+<line x1="880" y1="380" x2="665" y2="380" stroke="#111" stroke-width="2"/><text x="890" y="372" font-size="26">zone</text><text x="890" y="404" font-size="26">morte</text>
+<line x1="608" y1="582" x2="680" y2="740" stroke="#111" stroke-width="2"/><text x="520" y="780" font-size="26">alésages du barillet (en pointillé)</text>
+</svg>

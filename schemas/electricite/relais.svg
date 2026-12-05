@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="2000" height="1400" font-family="Arial"><rect width="1000" height="700" fill="white"/>
+<line x1="80" y1="80" x2="920" y2="80" stroke="#C62828" stroke-width="5"/><text x="40" y="70" font-size="26" font-weight="bold" fill="#C62828">+ 12 V</text>
+<line x1="80" y1="640" x2="920" y2="640" stroke="#222" stroke-width="5"/><text x="40" y="680" font-size="26" font-weight="bold">masse</text>
+<line x1="160" y1="80" x2="160" y2="140" stroke="#C62828" stroke-width="4"/><rect x="140" y="140" width="40" height="70" fill="white" stroke="#222" stroke-width="3"/><line x1="160" y1="140" x2="160" y2="210" stroke="#222" stroke-width="2"/><text x="195" y="185" font-size="26">F1</text>
+<line x1="160" y1="210" x2="160" y2="290" stroke="#1565C0" stroke-width="4"/><circle cx="160" cy="295" r="6" fill="#222"/><line x1="160" y1="295" x2="200" y2="345" stroke="#222" stroke-width="4"/><circle cx="160" cy="355" r="6" fill="#222"/><text x="210" y="335" font-size="26">interrupteur S1</text>
+<line x1="160" y1="355" x2="160" y2="400" stroke="#1565C0" stroke-width="4"/><line x1="160" y1="400" x2="380" y2="400" stroke="#1565C0" stroke-width="4"/>
+<rect x="380" y="370" width="60" height="120" fill="white" stroke="#222" stroke-width="3"/><line x1="380" y1="490" x2="440" y2="370" stroke="#222" stroke-width="2"/>
+<text x="350" y="395" font-size="24" font-weight="bold">86</text><text x="350" y="515" font-size="24" font-weight="bold">85</text>
+<line x1="410" y1="490" x2="410" y2="640" stroke="#1565C0" stroke-width="4"/>
+<rect x="330" y="230" width="380" height="290" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="10,6"/><text x="560" y="545" font-size="24">relais K1</text>
+<line x1="620" y1="80" x2="620" y2="270" stroke="#C62828" stroke-width="5"/><circle cx="620" cy="275" r="7" fill="#222"/><line x1="620" y1="275" x2="665" y2="335" stroke="#222" stroke-width="4"/><circle cx="620" cy="345" r="7" fill="#222"/>
+<text x="640" y="268" font-size="24" font-weight="bold">30</text><text x="640" y="372" font-size="24" font-weight="bold">87</text>
+<line x1="440" y1="430" x2="560" y2="320" stroke="#555" stroke-width="2" stroke-dasharray="8,6"/>
+<line x1="620" y1="345" x2="620" y2="460" stroke="#C62828" stroke-width="5"/><line x1="620" y1="460" x2="820" y2="460" stroke="#C62828" stroke-width="5"/>
+<circle cx="820" cy="530" r="45" fill="#FFF8E1" stroke="#222" stroke-width="3"/><line x1="788" y1="498" x2="852" y2="562" stroke="#222" stroke-width="3"/><line x1="852" y1="498" x2="788" y2="562" stroke="#222" stroke-width="3"/><text x="880" y="535" font-size="26">phare</text>
+<line x1="820" y1="460" x2="820" y2="485" stroke="#C62828" stroke-width="5"/><line x1="820" y1="575" x2="820" y2="640" stroke="#222" stroke-width="5"/>
+<circle cx="160" cy="250" r="9" fill="#FFEB3B" stroke="#222" stroke-width="2"/><text x="174" y="238" font-size="24" font-weight="bold">P1</text>
+<circle cx="300" cy="400" r="9" fill="#FFEB3B" stroke="#222" stroke-width="2"/><text x="314" y="388" font-size="24" font-weight="bold">P2</text>
+<circle cx="620" cy="180" r="9" fill="#FFEB3B" stroke="#222" stroke-width="2"/><text x="634" y="168" font-size="24" font-weight="bold">P3</text>
+<circle cx="700" cy="460" r="9" fill="#FFEB3B" stroke="#222" stroke-width="2"/><text x="714" y="448" font-size="24" font-weight="bold">P4</text>
+<circle cx="820" cy="610" r="9" fill="#FFEB3B" stroke="#222" stroke-width="2"/><text x="834" y="598" font-size="24" font-weight="bold">P5</text>
+<line x1="40" y1="600" x2="80" y2="600" stroke="#1565C0" stroke-width="4"/><text x="90" y="608" font-size="22">circuit de commande</text>
+<line x1="40" y1="560" x2="80" y2="560" stroke="#C62828" stroke-width="5"/><text x="90" y="568" font-size="22">circuit de puissance</text>
+</svg>

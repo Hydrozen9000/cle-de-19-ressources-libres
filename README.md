@@ -33,6 +33,14 @@ Les documents sont en PDF, prêts à imprimer en A4. Ils ne portent ni nom d'ét
 
 Une erreur, une amélioration, une version adaptée à une autre option (A agricole, C espaces verts) ? Ouvrez une *issue* ou proposez une modification (*pull request*). Toute contribution est la bienvenue.
 
+## Banque de schémas
+
+Les schémas des TP sont dans le dossier [schemas](schemas/) (SVG modifiables et PNG).
+
+## Outils de calcul en ligne
+
+Couple de serrage, vérin, perçage-taraudage, ajustements, roulements, courroies… : [hydrozen9000.github.io/coupleserrage](https://hydrozen9000.github.io/coupleserrage/) (code sous licence MIT : [dépôt coupleserrage](https://github.com/Hydrozen9000/coupleserrage)).
+
 ## Licence
 
 Ces documents sont publiés sous licence **Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International (CC BY-SA 4.0)**. Le texte complet est dans le fichier [LICENSE](LICENSE).
